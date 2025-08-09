@@ -25,7 +25,7 @@ SUBSCRIPTION_PASSWORD=your_secure_subscription_password_here
 ```bash
 TUNNEL_URLS=vless://,vmess://
 ```
-逗号分隔的 V2Ray URL 列表。每个 URL 应该是符合[节点要求](V2Ray.zh.md#入站要求)的有效 VLESS 或 VMess URL。
+逗号分隔的 V2Ray URL 列表。每个 URL 应该是符合[节点要求](V2Ray.zh#入站要求)的有效 VLESS 或 VMess URL。
 
 ```bash
 FLASK_SECRET_KEY=your_random_secret_key_here
@@ -50,7 +50,7 @@ LOG_LEVEL=INFO  # DEBUG, INFO, WARNING, ERROR, CRITICAL
 
 ### 提供商特定设置
 
-配置基本设置后，您可以添加提供商特定的配置。有关如何配置每个隧道提供商的详细信息，请参阅[提供商文档](Providers.zh.md)。
+配置基本设置后，您可以添加提供商特定的配置。有关如何配置每个隧道提供商的详细信息，请参阅[提供商文档](Providers.zh)。
 
 ### 日志配置
 
@@ -63,11 +63,11 @@ LOG_LEVEL=INFO
 LOG_FILE=app.log
 ```
 
-完成配置后，查看 [V2Ray 设置](V2Ray.zh.md)来设置您的 V2Ray 节点，或查看[隧道提供商](Providers.zh.md)来配置隧道提供商。
+完成配置后，查看 [V2Ray 设置](V2Ray.zh)来设置您的 V2Ray 节点，或查看[隧道提供商](Providers.zh)来配置隧道提供商。
 
 ---
 
 ## 🌍 语言版本
 
-- **[English](Configuration.md)** - English version
-- **[中文](Configuration.zh.md)** - 中文版本（当前页面）
+- **[English](Configuration)** - English version
+- **[中文](Configuration.zh)** - 中文版本（当前页面）

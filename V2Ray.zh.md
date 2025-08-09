@@ -40,5 +40,5 @@ ssh -N -L 0.0.0.0:10000:192.168.1.100:10000 -i optional-key-file user@192.168.1.
 
 ## 🌍 语言版本
 
-- **[English](V2Ray.md)** - English version
-- **[中文](V2Ray.zh.md)** - 中文版本（当前页面）
+- **[English](V2Ray)** - English version
+- **[中文](V2Ray.zh)** - 中文版本（当前页面）

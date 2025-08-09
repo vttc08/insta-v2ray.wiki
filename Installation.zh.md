@@ -7,7 +7,7 @@
 - **Python 运行时**（推荐 Python 3.10+）
 - **操作系统：** Linux、macOS、Docker（稍后支持）
 - **网络：** 隧道提供商所需的互联网连接，本 wiki 假设 V2Ray 家庭服务器不在恶意网络后面
-- **V2Ray 节点：** 运行中的本地 V2Ray 服务器（如需要，请参见 [V2Ray 配置](V2Ray.zh.md)）
+- **V2Ray 节点：** 运行中的本地 V2Ray 服务器（如需要，请参见 [V2Ray 配置](V2Ray.zh)）
 
 ## 安装方法
 
@@ -36,11 +36,11 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-继续查看[配置说明](Configuration.zh.md)来设置 `.env` 文件。
+继续查看[配置说明](Configuration.zh)来设置 `.env` 文件。
 
 #### 4. 安装隧道提供商二进制文件（可选）
 
-[隧道提供商](Providers.zh.md)
+[隧道提供商](Providers.zh)
 
 如果您想使用特定的隧道提供商，可能需要手动安装二进制文件。没有这些文件，应用程序将只使用简单 SSH 隧道的提供商。
 
@@ -48,7 +48,7 @@ cp .env.example .env
 
 #### 5. 配置 V2Ray 节点
 
-如果您还没有设置 V2Ray 节点，请按照 [V2Ray 配置](V2Ray.zh.md)指南创建您的本地 V2Ray 服务器。
+如果您还没有设置 V2Ray 节点，请按照 [V2Ray 配置](V2Ray.zh)指南创建您的本地 V2Ray 服务器。
 
 #### 6. 运行应用程序
 ```bash
@@ -61,11 +61,11 @@ python main.py
 
 Docker 支持计划在未来版本中提供。
 
-完成安装后，您可以继续查看[配置指南](Configuration.zh.md)来设置环境变量和配置文件。
+完成安装后，您可以继续查看[配置指南](Configuration.zh)来设置环境变量和配置文件。
 
 ---
 
 ## 🌍 语言版本
 
-- **[English](Installation.md)** - English version
-- **[中文](Installation.zh.md)** - 中文版本（当前页面）
+- **[English](Installation)** - English version
+- **[中文](Installation.zh)** - 中文版本（当前页面）

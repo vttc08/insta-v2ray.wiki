@@ -1,6 +1,6 @@
 # 提供商
 
-本页面提供 Insta-V2Ray 支持的隧道提供商概述，包括设置说明和最佳实践。如果任何提供商出现问题，请参阅[故障排除](Troubleshooting.zh.md)页面以获取常见解决方案。
+本页面提供 Insta-V2Ray 支持的隧道提供商概述，包括设置说明和最佳实践。如果任何提供商出现问题，请参阅[故障排除](Troubleshooting.zh)页面以获取常见解决方案。
 
 ### 定义：
 - **二进制文件存在**：提供商的二进制文件存在于以下位置之一：
@@ -39,7 +39,7 @@ chmod +x /path/to/binary
 
 **匿名**：隧道提供商是否允许无需帐户或注册的匿名使用
 
-**远程节点**：隧道提供商是否支持隧道运行在另一台服务器上的 V2Ray 节点。在提供商不支持远程节点的情况下，您可以使用 [SSH 隧道](V2Ray.zh.md#ssh-隧道)将端口转发到本地 V2Ray 节点。
+**远程节点**：隧道提供商是否支持隧道运行在另一台服务器上的 V2Ray 节点。在提供商不支持远程节点的情况下，您可以使用 [SSH 隧道](V2Ray.zh#ssh-隧道)将端口转发到本地 V2Ray 节点。
 
 ## Cloudflare Tunnel
 
@@ -146,7 +146,7 @@ tailscale status
 
 Localtunnel 是一个简单的 HTTP/TCP 隧道解决方案，使用 NodeJS 客户端创建到公共 URL 的隧道。它不如其他提供商可靠或快速，但仍然可以使用。不需要帐户或域名。
 
-> Localtunnel 仅在 localhost 上工作，如果您的 V2Ray 节点在不同服务器上运行，需要使用 [SSH 隧道](V2Ray.zh.md#ssh-隧道)。
+> Localtunnel 仅在 localhost 上工作，如果您的 V2Ray 节点在不同服务器上运行，需要使用 [SSH 隧道](V2Ray.zh#ssh-隧道)。
 
 > 注意：Localtunnel 不够可靠，无法处理许多并发连接，速度也不如其他提供商。
 
@@ -215,5 +215,5 @@ https://chatgpt.com/share/6892d752-9ca8-800b-91b7-d9882794ec1c
 
 ## 🌍 语言版本
 
-- **[English](Providers.md)** - English version
-- **[中文](Providers.zh.md)** - 中文版本（当前页面）
+- **[English](Providers)** - English version
+- **[中文](Providers.zh)** - 中文版本（当前页面）

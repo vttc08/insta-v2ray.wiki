@@ -24,7 +24,7 @@ Password for accessing V2Ray subscription URLs. Must be at least 16 characters l
 ```bash
 TUNNEL_URLS=vless://,vmess://
 ```
-Comma-separated list of V2Ray URLs. Each URL should be a valid VLESS or VMess URL according that meet [node requirements](V2Ray.md#inbound-requirements).
+Comma-separated list of V2Ray URLs. Each URL should be a valid VLESS or VMess URL according that meet [node requirements](V2Ray#inbound-requirements).
 
 ```bash
 FLASK_SECRET_KEY=your_random_secret_key_here
@@ -61,4 +61,4 @@ LOG_LEVEL=INFO
 LOG_FILE=app.log
 ```
 
-When done configuring, check out [V2Ray Setup](V2Ray.md) for setting up your V2Ray node, or [Tunnel Providers](Providers.md) for configuring tunnel providers.
+When done configuring, check out [V2Ray Setup](V2Ray) for setting up your V2Ray node, or [Tunnel Providers](Providers) for configuring tunnel providers.

@@ -34,11 +34,11 @@
 
 ### 故障排除
 
-请参阅[故障排除](Troubleshooting.zh.md)页面以获取常见问题和解决方案。
+请参阅[故障排除](Troubleshooting.zh)页面以获取常见问题和解决方案。
 
 ---
 
 ## 🌍 语言版本
 
-- **[English](Frontend.md)** - English version
-- **[中文](Frontend.zh.md)** - 中文版本（当前页面）
+- **[English](Frontend)** - English version
+- **[中文](Frontend.zh)** - 中文版本（当前页面）

@@ -1,6 +1,6 @@
 # Providers
 
-This page provides an overview of the tunnel providers supported by Insta-V2Ray, including setup instructions and best practices. If there are any issues with a provider, please refer to the [Troubleshooting](Troubleshooting.md) page for common solutions.
+This page provides an overview of the tunnel providers supported by Insta-V2Ray, including setup instructions and best practices. If there are any issues with a provider, please refer to the [Troubleshooting](Troubleshooting) page for common solutions.
 
 ### Definitions:
 - **Binary exists**: The provider's binary is present either:
@@ -39,7 +39,7 @@ The speedtest is measured using V2RayN client's bulit-in speedtest and may not r
 
 **Anonymous**: Whether the tunnel provider allows anonymous usage without an account or registration
 
-**Remote Node**: Whether the tunnel provider supports tunneling a V2Ray node running on another server. In cases where the provider does not support remote node, you can use [SSH Tunneling](V2Ray.md#ssh-tunneling) to forward the port to the local V2Ray node.
+**Remote Node**: Whether the tunnel provider supports tunneling a V2Ray node running on another server. In cases where the provider does not support remote node, you can use [SSH Tunneling](V2Ray#ssh-tunneling) to forward the port to the local V2Ray node.
 
 
 ## Cloudflare Tunnel
@@ -146,7 +146,7 @@ tailscale status
 
 Localtunnel is a simple HTTP/TCP tunneling solution which uses NodeJS client to create a tunnel to a public URL. It is not as reliable or fast as other providers, but it's still possible to use. No accounts or domains are required.
 
-> Localtunnel only works on localhost, [SSH Tunneling](V2Ray.md#ssh-tunneling) is required if your V2Ray node is running on a different server.
+> Localtunnel only works on localhost, [SSH Tunneling](V2Ray#ssh-tunneling) is required if your V2Ray node is running on a different server.
 
 > Note: Localtunnel is not as reliable and cannot handle many concurrent connections, the speed is not as good.
 

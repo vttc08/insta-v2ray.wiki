@@ -53,5 +53,5 @@ export default {
 
 ## 🌍 语言版本
 
-- **[English](Public.md)** - English version
-- **[中文](Public.zh.md)** - 中文版本（当前页面）
+- **[English](Public)** - English version
+- **[中文](Public.zh)** - 中文版本（当前页面）

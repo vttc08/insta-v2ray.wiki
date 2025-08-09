@@ -20,7 +20,7 @@
 
 说到白嫖，您可以白嫖 VPS，如 [Oracle Cloud 免费层](https://www.oracle.com/cloud/free/)，当正确设置时，您可以免费永远获得多达 4 核、24GB RAM、200GB SSD、每月 10TB 流量。虽然根据您的地区，它可能不是最好的，甚至与 Cloudflare Tunnel 相比有所不足，但它仍然是 VPS，假域名，任何协议，即使 `trycloudflare.com` 被阻止，您仍可以在 VPS 上伪造 `tryoracle.com`。至于白嫖 Oracle Cloud 与其他免费隧道提供商，Oracle Cloud 在糟糕的日子里可以持续提供 5-10MB/s+，无法阻止，而免费隧道提供商在 kbps 范围内，经常超时。即使有 100 ms 延迟和较慢的速度（比 Cloudflare Tunnel），白嫖 Oracle Cloud 显然比勉强工作的免费提供商要好得多。
 
-虽然我在[故障排除](Troubleshooting.zh.md)页面中提到了链式代理，我们也可以白嫖公共 V2Ray 节点（我不会链接任何）并将其与永久 Cloudflare Tunnel 或任何 Insta-V2Ray 提供商链接，我不会惊讶于免费 V2Ray 节点的体验比免费隧道提供商更好。
+虽然我在[故障排除](Troubleshooting.zh)页面中提到了链式代理，我们也可以白嫖公共 V2Ray 节点（我不会链接任何）并将其与永久 Cloudflare Tunnel 或任何 Insta-V2Ray 提供商链接，我不会惊讶于免费 V2Ray 节点的体验比免费隧道提供商更好。
 
 如果您想要廉价的超快 VPS，[Vultr](https://www.vultr.com/?ref=9751750-9J) 提供按需付费的 VPS，低至 $0.01/小时，您只能在遇到恶意网络时使用并在之后关闭。或选择 [RackNerd](https://my.racknerd.com/aff.php?aff=15315)，年度计划低至 $12/年。
 
@@ -33,5 +33,5 @@
 
 ## 🌍 语言版本
 
-- **[English](RealityCheck.md)** - English version
-- **[中文](RealityCheck.zh.md)** - 中文版本（当前页面）
+- **[English](RealityCheck)** - English version
+- **[中文](RealityCheck.zh)** - 中文版本（当前页面）

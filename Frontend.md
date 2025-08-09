@@ -34,4 +34,4 @@ Each tunnel has a start and stop button to control its status.
 
 ### Troubleshooting
 
-Please refer to the [Troubleshooting](Troubleshooting.md) page for common issues and solutions.
+Please refer to the [Troubleshooting](Troubleshooting) page for common issues and solutions.
