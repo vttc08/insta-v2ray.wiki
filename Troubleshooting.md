@@ -52,6 +52,7 @@ Here are some potential issues that cause the subscription URL not working:
     - Make sure you entered the correct subscription URL (configured in the `.env` file), follow the [configuration](Configuration.md) guide to get the correct URL.
     - Check the Insta-V2Ray server URL on a web browser first, if it shows error, then subscription will not work; if not, then the issue is likely with your V2Ray client.
     - For issues #1,3,4 or if you encoutered `NET::ERR_CERT_AUTHORITY_INVALID` error, please follow [public access setup](Public.md) and specifically [Cloudflare Pages Proxy](Public.md#cloudflare-pages-proxy) to resolve issues and get a clean URL.
+- **Wrong URL/Password** - if you provided a subscription password in the `.env` file but tries to access the URL with the correct but results in a 404 error, then the password is not strong enough, and the Insta-V2Ray server has generated a new password, you can either update the `.env` file with a [password meeting the requirements](Configuration.md#required-settings) or check the current logs to see the generated password
 
 ### I can't access anything using V2Ray
 If you can connect to the V2Ray node but cannot access any websites, several issues may be causing this:
