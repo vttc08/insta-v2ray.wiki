@@ -52,6 +52,8 @@
     - 确保您输入了正确的订阅 URL（在 `.env` 文件中配置），按照[配置](Configuration.zh.md)指南获取正确的 URL。
     - 首先在 Web 浏览器上检查 Insta-V2Ray 服务器 URL，如果显示错误，则订阅不会工作；如果没有，则问题可能出在您的 V2Ray 客户端上。
     - 对于问题 #1,3,4 或如果您遇到 `NET::ERR_CERT_AUTHORITY_INVALID` 错误，请按照[公共访问设置](Public.zh.md)，特别是 [Cloudflare Pages 代理](Public.zh.md#设置-cloudflare-pages-代理)来解决问题并获得干净的 URL。
+- **错误的 URL/密码** - 如果您在 `.env` 文件中设置了订阅密码，但访问订阅 URL 时出现 404 错误，说明密码强度不够，Insta-V2Ray 服务器已生成新密码。您可以在 `.env` 文件中更新一个[符合要求的密码](Configuration.zh.md#必需设置)，或查看当前日志获取生成的密码。
+
 
 ### 我无法使用 V2Ray 访问任何内容
 如果您可以连接到 V2Ray 节点但无法访问任何网站，可能有几个问题导致此情况：
