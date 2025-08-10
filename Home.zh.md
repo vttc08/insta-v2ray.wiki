@@ -8,16 +8,16 @@
 
 ## 🚀 快速开始
 
-- **[安装说明](Installation.zh)** - 在您的系统上设置 Insta-V2Ray
-- **[配置说明](Configuration.zh)** - 配置环境变量和设置
+- **[安装说明](https://github.com/vttc08/insta-v2ray/wiki/Installation.zh)** - 在您的系统上设置 Insta-V2Ray
+- **[配置说明](https://github.com/vttc08/insta-v2ray/wiki/Configuration.zh)** - 配置环境变量和设置
 
 ### 📚 文档
 
-- **[V2Ray 配置](V2Ray.zh)** - 设置 V2Ray 节点
-- **[隧道提供商](Providers.zh)** - 支持的隧道提供商及使用方法
-- **[前端文档](Frontend.zh)** - 使用 Web 控制面板管理节点和隧道
-- **[公共访问](Public.zh)** - 使 Insta-V2Ray 控制面板可公开访问
-- **[故障排除](Troubleshooting.zh)** - 常见问题和解决方案
+- **[V2Ray 配置](https://github.com/vttc08/insta-v2ray/wiki/V2Ray.zh)** - 设置 V2Ray 节点
+- **[隧道提供商](https://github.com/vttc08/insta-v2ray/wiki/Providers.zh)** - 支持的隧道提供商及使用方法
+- **[前端文档](https://github.com/vttc08/insta-v2ray/wiki/Frontend.zh)** - 使用 Web 控制面板管理节点和隧道
+- **[公共访问](https://github.com/vttc08/insta-v2ray/wiki/Public.zh)** - 使 Insta-V2Ray 控制面板可公开访问
+- **[故障排除](https://github.com/vttc08/insta-v2ray/wiki/Troubleshooting.zh)** - 常见问题和解决方案
 
 ## 截图
 ![alt text](image-2.png)
@@ -29,5 +29,5 @@
 
 ## 🌍 语言选项
 
-- **[English](Home)** - English version
-- **[中文](Home.zh)** - 中文版本（当前页面）
+- **[English](https://github.com/vttc08/insta-v2ray/wiki/Home)** - English version
+- **[中文](https://github.com/vttc08/insta-v2ray/wiki/Home.zh)** - 中文版本（当前页面）

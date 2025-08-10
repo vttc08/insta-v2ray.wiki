@@ -1,7 +1,7 @@
 # Insta-V2Ray Wiki
 
 ## 🌍 Language / 语言
-- **[English](#english-documentation)** | **[中文](#中文文档)**
+- **[English](https://github.com/vttc08/insta-v2ray/wiki/Home)** | **[中文](https://github.com/vttc08/insta-v2ray/wiki/Home.zh)**
 
 ---
 
