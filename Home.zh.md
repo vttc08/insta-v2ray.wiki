@@ -1,5 +1,7 @@
 # 欢迎使用 Insta-V2Ray Wiki! 🌐
 
+**🌐语言选项** [English](https://github.com/vttc08/insta-v2ray/wiki/Home) | **[中文](https://github.com/vttc08/insta-v2ray/wiki/Home.zh)**
+
 <p align="center">
     <img src="https://github.com/vttc08/insta-v2ray/raw/main/iv2ray.png" alt="Insta-V2Ray Logo" width="150"/>
 </p>
