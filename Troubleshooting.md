@@ -28,7 +28,7 @@ If you use the frontend, you may see an error toast message like, `Unable to sta
 If you see a tunnel in the dashboard that shows `-1` in V2Ray client but in the dashboard shows the tunnel is started and has a public URL, this is likely caused by the following issues:
 - **SSH Forwarding not setup** - if the tunnel provider does not support remote node, it will default to using the port of the V2Ray node and defaulting to `localhost`, such tunnel providers will not work unless you have [SSH forwarding](V2Ray#ssh-tunneling) setup.
 - **Provider Issues** - the tunnel provider or the binary is having problems, e.g. in some cases for Tailscale funnel, even if the funnel is started and a public URL is generated, Tailscale does not tunnel the traffic correctly, leading to errors even in web browser. You can try manually restarting the tunnel or ignore the provider.
-- **Provider Expired** - some providers will automatically expire the tunnel after a certain period of time, in this case, you must manually restart the tunnel and refresh the subscription.
+- **Provider Expired** - some providers will automatically expire the tunnel after a certain period of time, in this case, you must manually restart the tunnel and refresh the subscription. You can also set a keep-alive interval in the `.env` file to automatically restart the tunnel before it expires, see [Provider Expire/Keep-Alive](Configuration#provider-expirekeep-alive) for details.
 - **Malicious Network** - if you are behind a hostile network, the network provider may be SNI poisoning some provider URLs, by hijacking certificates or resetting the connection, sadly this is a [reality check](RealityCheck) and one of the downfall of using this project
 
 How to distinguish the errors:

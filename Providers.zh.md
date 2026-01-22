@@ -70,6 +70,11 @@ CLOUDFLARE_EXTRA_ARGS='--region=us --protocol=quic'
 1. 从 [Cloudflare 官方网站](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/)下载 Cloudflare Tunnel 二进制文件，选择适合您的操作系统和架构的二进制文件。
 2. 将二进制文件放在 Insta-V2Ray 安装目录的 `./bin` 目录中，如有必要重命名为 `cloudflared`，否则更新 `.env` 文件中的 `CLOUDFLARE_BINARY` 变量以指向正确的路径。
 
+您也可以使用帮助脚本自动下载和安装二进制文件：
+```bash
+python -m helper.downloader cloudflared
+```
+
 ## Zrok
 
 | 方法 | 隧道限制 | 速度* | 使用上限 | 匿名 | 远程节点 |
@@ -77,8 +82,6 @@ CLOUDFLARE_EXTRA_ARGS='--region=us --protocol=quic'
 | Static Binary | n/a | 10MB/s | 5GB/天 | ❌ | ✅ |
 
 Zrok 是基于 OpenZiti 构建的解决方案，可以将本地服务公开到互联网，速度不错但不如 Cloudflare Tunnel。需要帐户。
-
-> 有时启动 Zrok 隧道需要超过 10 秒，前端会显示错误，在这种情况下，您可能需要手动重试并重启隧道，将来会实现更高的超时限制。
 
 > 虽然速度很快，但 Zrok 有 [每天 5GB 的限制](https://zrok.io/pricing/)，除非您的 V2Ray 节点有使用统计，当达到 Zrok 限制时，隧道会静默失败
 
@@ -102,6 +105,11 @@ Zrok 已有一个[快速入门指南](https://docs.zrok.io/docs/getting-started/
 3. 登录到 [Zrok API 控制台](https://api.zrok.io/) 的 API 控制台，并按照快速入门指南获取令牌。
 ```bash
 zrok enable your-token-here
+```
+
+您也可以使用帮助脚本下载 zrok 二进制文件；但是，您仍然需要手动登录：
+```bash
+python -m helper.downloader zrok
 ```
 
 ## Tailscale (CLI)

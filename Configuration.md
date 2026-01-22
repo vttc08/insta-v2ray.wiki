@@ -16,6 +16,8 @@ API_PASSWORD=your_secure_api_password_here
 ```
 Password for accessing the API by frontends, e.g. `http://localhost:5000/$API_PASSWORD/...`
 
+Additionally, this is the password used to access the web dashboard.
+
 ```bash
 SUBSCRIPTION_PASSWORD=your_secure_subscription_password_here
 ```
@@ -48,7 +50,25 @@ LOG_LEVEL=INFO  # DEBUG, INFO, WARNING, ERROR, CRITICAL
 ```
 ### Provider-Specific Settings
 
-After configuring the basic settings, you can add provider-specific configurations. Please refer to [providers documentation]() for details on how to configure each tunnel provider.
+After configuring the basic settings, you can add provider-specific configurations. Please refer to [providers documentation](Providers) for details on how to configure each tunnel provider.
+
+#### Provider Expire/Keep-Alive
+
+The application supports setting expiry and keep-alive intervals for tunnel providers. By default, providers expire after 8 hours (28800 seconds) and have no keep-alive.
+
+- Expire: the number of seconds the tunnel will remain active before being terminated automatically
+- Keep-Alive: the number of seconds the app will restart the tunnel to remain active, useful if providers restrict session duration
+
+Use the following format in the `.env` file:
+```bash
+PROVIDERCLASS_KEEPALIVE=3600  # e.g. 1 hour
+PROVIDERCLASS_EXPIRE=28800     # e.g. 8 hours
+```
+Replace `PROVIDERCLASS` with the actual class name of the provider as defined in the codebase (for manually created providers). Currently, these provider classes are present: `Pinggy`, `Cloudflare`, `Tailscale`, `LocalTunnel`, `Zrok`.
+
+If no value are set, the defaults will be used. If the value is set to `0`, the feature is disabled. In the case above, the app will restart the tunnel every hour and shut it down after 8 hours.
+
+> Warning: While the keep-alive can help maintain active tunnels and bypass provider restrictions, some providers may ban users for keep-alive usage. Use with caution. Using tunnel without expiry will lead to heavy resource consumption.
 
 ### Logging Configuration
 
@@ -62,3 +82,17 @@ LOG_FILE=app.log
 ```
 
 When done configuring, check out [V2Ray Setup](V2Ray) for setting up your V2Ray node, or [Tunnel Providers](Providers) for configuring tunnel providers.
+
+### Custom Frontend Configuration
+
+By default, Insta-V2Ray will serve a Cloudflare unauthorized page when accessing the root URL. 
+
+![alt text](image-8.png)
+
+To customize the frontend, you can create your own HTML files and place them in the `templates/` directory and set the `CUSTOM_FRONTEND` variable in the `.env` file to `true`.
+
+```bash
+CUSTOM_FRONTEND=true
+```
+
+> Note: Linking local CSS stylesheets and JavaScript files is not supported, you'll need to contain the resources within the HTML.

@@ -12,8 +12,8 @@ You can use free domain names such as `dpdns.org` which can be managed by Cloudf
 
 You can follow the this webshite, [DigitalPlat](https://domain.digitalplat.org/), as well as YouTube videos on registration and managing it with Cloudflare.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7kfsTsTKYBs?si=-oyyAF3uY98YsJv4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K_cqWsHQaGI?si=yiqdrs6BEZaQ-gB0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+- [Free Domain Registration Tutorial](https://www.youtube.com/watch?v=7kfsTsTKYBs)
+- [Cloudflare Domain Management Setup](https://www.youtube.com/watch?v=K_cqWsHQaGI)
 
 ### Setup Cloudflare Tunnel
 
@@ -27,6 +27,8 @@ After the tunnel is setup, select the tunnel and click `Edit`.
 - proceed to `public hostname` and add a new public hostname
 - subdomain can be anything you like, and domain is the same `dpdns.org` domain you registered earlier
 - for `Service`, select `HTTP` and enter the URL of your Insta-V2Ray server, which is usually `http://insta-v2ray-server-ip:5000`
+
+![alt text](image-11.png)
 
 After setup, you should be publicly access the dashboard at `https://yoursubdomain.your.dpdns.org`.
 

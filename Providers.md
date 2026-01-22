@@ -71,6 +71,11 @@ Additional arguments to pass to the Cloudflare binary for customization, full li
 1. Download the Cloudflare Tunnel binary from [Cloudflare's official site](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/), choose the binary for your OS and architecture.
 2. Place the binary in the `./bin` directory of your Insta-V2Ray installation and rename it to `cloudflared` if necessary, otherwise, update the `CLOUDFLARE_BINARY` variable in your `.env` file to point to the correct path.
 
+You can also use the helper script to download and install the binary automatically:
+```bash
+python -m helper.downloader cloudflared
+```
+
 ## Zrok
 
 | Method | Tunnel Limits | Speed* | Usage Cap | Anonymous | Remote Node |
@@ -78,8 +83,6 @@ Additional arguments to pass to the Cloudflare binary for customization, full li
 | Static Binary | n/a | 10MB/s | 5GB/day | ❌ | ✅ |
 
 Zrok is a solution build on OpenZiti, which can expose local services publicly to the internet, the speed is decent but not as good as Cloudflare Tunnel. Account is required.
-
-> Sometimes starting a Zrok tunnel takes more than 10 seconds and the frontend will show an error, in this case, you may need to manually try again and restart the tunnel, higher timeout limits will be implemented in the future.
 
 > While the speed is fast, Zrok has a [daily limit of 5GB](https://zrok.io/pricing/), unless your V2Ray node has usage statistics, when Zrok limit is reached, the tunnel will fail silently
 
@@ -102,6 +105,11 @@ If you already setup Zrok before, the binary stores the configuration in `~/.zro
 3. Login to the API console at [Zrok API Console](https://api.zrok.io/) and follow the quickstart guide to acquire the token.
 ```bash
 zrok enable your-token-here
+```
+
+You can also download the zrok binary using the helper script; however, you still need to login manually:
+```bash
+python -m helper.downloader zrok
 ```
 
 ## Tailscale (CLI)

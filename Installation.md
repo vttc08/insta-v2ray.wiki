@@ -50,12 +50,22 @@ By default the application will search for binaries in the `bin/` directory, whi
 
 If you haven't set up a V2Ray node yet, follow the [V2Ray Configuration](V2Ray) guide to create your local V2Ray server.
 
-#### 6. Run the Application
+Alternatively, there is a provided `xray.json` with hardcoded configuration and a corresponding URL in the `.env.example` file.
+
 ```bash
-python main.py
+bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release.sh)" @ install
+cp .env.example .env
+xray -c xray.json &
 ```
 
-The application will start on `http://localhost:5000` by default.
+#### 6. Run the Application
+```bash
+gunicorn --bind 0.0.0.0:5000 main:app
+```
+
+The application will start the production server on port 5000 by default. Assuming you did not change the API Password in the environment file, you can access the web dashboard at:
+
+[http://localhost:5000/your_secure_api_password_here/dashboard](http://localhost:5000/your_secure_api_password_here/dashboard)
 
 ### Method 2: Docker (Coming Soon)
 

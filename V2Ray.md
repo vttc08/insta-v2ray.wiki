@@ -2,7 +2,7 @@
 
 ## Node Creation
 
-To create a local V2Ray node, 3X-UI is recommended GUI, alternatively, you can use `xray` binary and configuration files.
+To create a local V2Ray node, 3X-UI is recommended GUI, alternatively, you can use `xray` binary and configuration files. This is documented in the [Installation Guide](Installation).
 
 The installation and configuration of 3X-UI can be found in the [3X-UI documentation](https://github.com/MHSanaei/3x-ui/wiki).
 
@@ -23,7 +23,11 @@ When using 3X-UI, when you copy the node URL, the IP address will be automatical
 
 The intent of Insta-V2Ray is to access local resources behind NAT, so the V2Ray node should be configured to access private IP address. Additional setup is needed in 3X-UI.
 
-`Xray Configs` > `Basic Routing` > `Blocked IPs` and uncheck `LAN`
+`Xray Configs` > `Basic Routing` > `Blocked IPs` and uncheck `Private IPs`
+
+![3x-ui-1](image-6.png)
+
+![3x-ui-2](image-7.png)
 
 ### SSH Tunneling
 

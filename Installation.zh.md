@@ -50,12 +50,21 @@ cp .env.example .env
 
 如果您还没有设置 V2Ray 节点，请按照 [V2Ray 配置](V2Ray.zh)指南创建您的本地 V2Ray 服务器。
 
-#### 6. 运行应用程序
+或者，也提供了一个带有硬编码配置的 `xray.json` 文件，在 `.env.example` 文件中有对应的 URL。
+
 ```bash
-python main.py
+bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release.sh)" @ install
+cp .env.example .env
+xray -c xray.json &
 ```
 
-应用程序默认将在 `http://localhost:5000` 上启动。
+#### 6. 运行应用程序
+```bash
+gunicorn --bind 0.0.0.0:5000 main:app
+```
+
+应用程序默认将在端口 5000 上启动生产服务器。假设您没有更改环境文件中的 API 密码，您可以在以下地址访问 Web 控制面板：
+[http://localhost:5000/your_secure_api_password_here/dashboard](http://localhost:5000/your_secure_api_password_here/dashboard)
 
 ### 方法 2：Docker（即将推出）
 

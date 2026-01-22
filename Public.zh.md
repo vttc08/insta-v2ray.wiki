@@ -12,8 +12,8 @@
 
 您可以按照这个网站 [DigitalPlat](https://domain.digitalplat.org/) 以及 YouTube 视频进行注册并使用 Cloudflare 管理。
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7kfsTsTKYBs?si=-oyyAF3uY98YsJv4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K_cqWsHQaGI?si=yiqdrs6BEZaQ-gB0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+- [免费域名注册教程](https://www.youtube.com/watch?v=7kfsTsTKYBs)
+- [Cloudflare 域名管理设置](https://www.youtube.com/watch?v=K_cqWsHQaGI)
 
 ### 设置 Cloudflare Tunnel
 
@@ -27,7 +27,7 @@
 - 进入 `public hostname` 并添加新的公共主机名
 - 子域可以是您喜欢的任何名称，域是您之前注册的相同 `dpdns.org` 域
 - 对于 `Service`，选择 `HTTP` 并输入您的 Insta-V2Ray 服务器的 URL，通常是 `http://insta-v2ray-server-ip:5000`
-
+![alt text](image-11.png)
 设置完成后，您应该能够在 `https://yoursubdomain.your.dpdns.org` 公开访问控制面板。
 
 ### 设置 Cloudflare Pages 代理

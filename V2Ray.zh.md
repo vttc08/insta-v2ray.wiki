@@ -2,7 +2,7 @@
 
 ## 节点创建
 
-要创建本地 V2Ray 节点，推荐使用 3X-UI 图形界面，或者您也可以使用 `xray` 二进制文件和配置文件。
+要创建本地 V2Ray 节点，推荐使用 3X-UI 图形界面，或者您也可以使用 `xray` 二进制文件和配置文件。这在[安装指南](Installation.zh)中有记录。
 
 3X-UI 的安装和配置可以在 [3X-UI 文档](https://github.com/MHSanaei/3x-ui/wiki)中找到。
 
@@ -23,7 +23,11 @@
 
 Insta-V2Ray 的目的是访问 NAT 后面的本地资源，因此 V2Ray 节点应配置为访问私有 IP 地址。在 3X-UI 中需要额外设置。
 
-`Xray Configs` > `Basic Routing` > `Blocked IPs` 并取消勾选 `LAN`
+`Xray Configs` > `Basic Routing` > `Blocked IPs` 并取消勾选 `Private IPs`
+
+![3x-ui-1](image-6.png)
+
+![3x-ui-2](image-7.png)
 
 ### SSH 隧道
 
