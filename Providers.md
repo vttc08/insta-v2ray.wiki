@@ -112,6 +112,8 @@ You can also download the zrok binary using the helper script; however, you stil
 python -m helper.downloader zrok
 ```
 
+If you're running this application outside the user's TTY or tmux session, the application/Zrok needs access to the `$HOME` environment variable and a TTY; otherwise, Zrok will fail.
+
 ## Tailscale (CLI)
 
 | Method | Tunnel Limits | Speed* | Usage Cap | Anonymous | Remote Node |
@@ -187,6 +189,12 @@ Pinggy is a simple HTTP/TCP tunneling solution that allows you to expose your lo
 ### Prerequisites
 
 - **Pinggy Account (optional)** - If you want to use Pinggy's free tier, you need to create an account on [Pinggy](https://pinggy.io/), otherwise you'll be defaulted to the anonymous free tier which has limited features.
+
+- **SSH Public Key (optional)** - On some newer Linux distributions with newer OpenSSH, no-auth SSH is disabled. Even if Pinggy requires no authentication, Pinggy/OpenSSH may still prompt for a password, causing the application to fail. To fix this, simply generate a dummy SSH keypair.
+
+```bash
+ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""
+```
 
 ### Environment Variables
 ```bash

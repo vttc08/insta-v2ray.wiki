@@ -91,7 +91,7 @@ LOG_FILE=app.log
 
 ![alt text](image-8.png)
 
-要自定义前端，您可以创建自己的 HTML 文件并将它们放在 `templates/` 目录中，并在 `.env` 文件中将 `CUSTOM_FRONTEND` 变量设置为 `true`。
+要自定义前端，您可以创建自己的 HTML 文件并将它们放在 `templates/` 目录中，并在 `.env` 文件中将 `CUSTOM_FRONTEND` 变量设置为 `true`。请将 `templates/index.html` 替换为您自己的单页 HTML 文件。
 
 ```bash
 CUSTOM_FRONTEND=true

@@ -112,6 +112,8 @@ zrok enable your-token-here
 python -m helper.downloader zrok
 ```
 
+如果您在用户 TTY 或 tmux 会话之外运行此应用程序，应用程序和 Zrok 需要访问 `$HOME` 环境变量以及 TTY，否则 Zrok 将会失败。
+
 ## Tailscale (CLI)
 
 | 方法 | 隧道限制 | 速度* | 使用上限 | 匿名 | 远程节点 |
@@ -187,6 +189,12 @@ Pinggy 是一个简单的 HTTP/TCP 隧道解决方案，允许您将本地服务
 ### 先决条件
 
 - **Pinggy 帐户（可选）** - 如果您想使用 Pinggy 的免费层，需要在 [Pinggy](https://pinggy.io/) 上创建帐户，否则您将默认使用功能有限的匿名免费层。
+
+- **SSH 公钥（可选）** - 在一些使用较新 OpenSSH 的新版 Linux 发行版中，无认证 SSH 可能已被禁用。即使 Pinggy 不要求身份验证，Pinggy/OpenSSH 仍可能提示输入密码，导致应用程序失败。要解决此问题，只需生成一个虚拟 SSH 密钥对。
+
+```bash
+ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""
+```
 
 ### 环境变量
 ```bash

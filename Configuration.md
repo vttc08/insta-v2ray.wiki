@@ -89,7 +89,7 @@ By default, Insta-V2Ray will serve a Cloudflare unauthorized page when accessing
 
 ![alt text](image-8.png)
 
-To customize the frontend, you can create your own HTML files and place them in the `templates/` directory and set the `CUSTOM_FRONTEND` variable in the `.env` file to `true`.
+To customize the frontend, you can create your own HTML files and place them in the `templates/` directory and set the `CUSTOM_FRONTEND` variable in the `.env` file to `true`. Replace the `templates/index.html` with your own single page HTML file.
 
 ```bash
 CUSTOM_FRONTEND=true
